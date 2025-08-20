@@ -1,0 +1,24 @@
+body {
+  background-color: #bb92d8;
+}
+
+h2 {
+    color:  #804da8;
+  text-align: center;
+  margin-bottom: 50px;
+  font-family: 'UnifrakturCook';
+}
+
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #b185d3;
+  border-radius: 10px;
+
+}
+.btn-su {
+    color: #76489a;
+    background-color: #e0ccf0;
+}

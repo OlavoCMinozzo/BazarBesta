@@ -1,0 +1,16 @@
+body {
+  background-color: #bb92d8;
+}
+
+h2 {
+    color:  #804da8;
+  text-align: center;
+  margin-bottom: 50px;
+  font-family: 'UnifrakturCook';
+}
+
+#total {
+  font-weight: bold;
+  color:  #804da8;
+  text-align: right;
+}
